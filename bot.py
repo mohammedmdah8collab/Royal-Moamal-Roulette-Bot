@@ -40,8 +40,8 @@ from aiogram.types import (
 
 # =========================== إعدادات التشغيل ===========================
 # ضع رقم حساب المالك الأساسي هنا، ثم ضع توكن البوت من BotFather.
-OWNER_ID = 0
-BOT_TOKEN = ""
+OWNER_ID = "7683201905" 
+BOT_TOKEN = "9204109283:AAF7ahbPkBgaVAkoUmUL_nxCxZZrAbQ3U-M"
 
 # لا تحتاج إلى إنشاء هذا الملف يدوياً؛ ينشأ تلقائياً بجانب bot.py.
 DB_PATH = Path(__file__).with_name("roulette_moammal.sqlite3")
